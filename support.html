@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Bamboo Oracle</title>
+  <style>
+    :root {
+      --bg: #141a17;
+      --surface: #1e2822;
+      --gold: #d9b873;
+      --ink: #ebe8da;
+      --muted: #a6a294;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { color: var(--gold); font-size: 1.75rem; margin-bottom: 0.25rem; }
+    h2 { color: var(--gold); font-size: 1.15rem; margin-top: 2rem; }
+    p, li { color: var(--ink); }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--gold); }
+    nav { margin: 1.5rem 0; }
+    nav a { margin-right: 1rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid rgba(217, 184, 115, 0.25);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-top: 1rem;
+    }
+    ul { padding-left: 1.25rem; }
+    code { color: var(--gold); font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Bamboo Oracle Support</h1>
+    <p class="muted">Fortune sticks · Divination · Palm reading</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Email us at <a href="mailto:donal.cheung@gmail.com">donal.cheung@gmail.com</a>. We usually respond within a few business days.</p>
+      <p>Please include your iOS version and a short description of the issue. Screenshots help.</p>
+    </section>
+
+    <section>
+      <h2>FAQ</h2>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Restore Premium purchases</h2>
+      <p>Open the app → <strong>Settings</strong> (gear icon) → <strong>Restore Purchases</strong>, or open the Premium paywall and tap <strong>Restore Purchases</strong>. Purchases are tied to your Apple ID.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">“Products unavailable” on the paywall (TestFlight / App Store)</h2>
+      <p>Premium products must be configured in App Store Connect with these exact IDs:</p>
+      <ul>
+        <li><code>com.bambooracle.app.premium.weekly</code></li>
+        <li><code>com.bambooracle.app.premium.monthly</code></li>
+        <li><code>com.bambooracle.app.premium.yearly</code></li>
+        <li><code>com.bambooracle.app.premium.lifetime</code></li>
+      </ul>
+      <p>Sign the Paid Apps Agreement, complete IAP metadata, wait up to an hour after creating products, then reinstall from TestFlight. Test purchases with a <strong>Sandbox Apple ID</strong> (Settings → App Store → Sandbox Account).</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Free daily limits</h2>
+      <p>Free users receive 2 fortune stick draws and 1 divination reading per day (resets at midnight local time). Palm reading requires Premium.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Cancel a subscription</h2>
+      <p>Subscriptions are managed by Apple: <strong>Settings → [your name] → Subscriptions → Bamboo Oracle</strong>.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Camera / palm reading</h2>
+      <p>Allow camera access when prompted. Use good lighting and follow the on-screen palm guide. Premium is required for palm reading.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Shake to draw fortune sticks</h2>
+      <p>Shake your iPhone firmly three times, or tap the draw button three times. Shake detection works best on a physical device.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Language</h2>
+      <p>English and Traditional Chinese (繁體中文) are supported under Settings → Language.</p>
+
+      <h2 style="margin-top:1.25rem;font-size:1rem;">Entertainment only</h2>
+      <p>Bamboo Oracle is for cultural and spiritual reflection. It does not provide medical, legal, or financial advice.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>See our <a href="privacy.html">Privacy Policy</a>. Your readings and birth info stay on your device.</p>
+    </section>
+  </div>
+</body>
+</html>
